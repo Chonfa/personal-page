@@ -30,7 +30,7 @@
         <a href="#opiniones">Opiniones</a>
         <a href="#preguntas">Preguntas</a>
       </nav>
-      <a class="btn btn--main nav__cta" data-turno href="#turno">Pedir turno</a>
+      <a class="btn btn--main nav__cta" data-whatsapp data-mensaje="Hola Guadalupe, quiero pedir un turno." href="#turno">Pedir turno</a>
     </div>
   </header>
 
@@ -42,7 +42,7 @@
           <p class="hero__role">Nutricionista veterinaria, egresada de la UBA. Alimentación natural y BARF para perros y gatos.</p>
           <p>En una consulta online o presencial en Caballito vemos qué come hoy tu animal y armamos una alimentación acorde a su salud y a tu rutina.</p>
           <div class="hero__cta">
-            <a class="btn btn--main" data-turno href="#turno">Pedir turno</a>
+            <a class="btn btn--main" data-whatsapp data-mensaje="Hola Guadalupe, quiero pedir un turno." href="#turno">Pedir turno</a>
             <a class="btn" href="#etapas">Ver si es para vos</a>
           </div>
         </div>
@@ -112,7 +112,7 @@
       <div class="wrap">
         <h2>Cómo funciona</h2>
         <ol class="steps">
-          <li><h3>Pedís el turno</h3><p>Lo agendás online y elegís si la consulta es a distancia o en Caballito.</p></li>
+          <li><h3>Pedís el turno</h3><p>Me escribís por WhatsApp y coordinamos el día y si la consulta es a distancia o en Caballito.</p></li>
           <li><h3>Reunís la información</h3><p>Peso, edad, qué come por día y los estudios que ya tengas.</p></li>
           <li><h3>Hacemos la consulta</h3><p>Repasamos su historia, su estado y tu rutina, y definimos qué tipo de dieta tiene sentido.</p></li>
           <li><h3>Empezás el cambio</h3><p>Con indicaciones sobre qué darle, cuánto y cómo hacer la transición de a poco.</p></li>
@@ -120,7 +120,7 @@
         <dl class="facts">
           <div><dt>Online</dt><dd>A distancia, desde donde estés.</dd></div>
           <div><dt>Presencial</dt><dd>En una veterinaria de Caballito, CABA.</dd></div>
-          <div><dt>Turnos</dt><dd>Se agendan online.</dd></div>
+          <div><dt>Turnos</dt><dd>Se coordinan por WhatsApp.</dd></div>
         </dl>
       </div>
     </section>
@@ -165,15 +165,11 @@
       <div class="wrap duo duo--turno">
         <div>
           <h2>Pedí tu turno</h2>
-          <p class="lead">Se agenda online. La consulta puede ser a distancia o presencial en una veterinaria de Caballito.</p>
-          <a class="btn btn--main btn--big" data-turno data-agenda hidden href="#turno">Agendar online</a>
-          <p class="soon" data-sin-agenda>La agenda online todavía no está habilitada. Muy pronto vas a poder reservar desde acá.</p>
-          <h3>¿Preferís hablarlo antes?</h3>
+          <p class="lead">Escribime por WhatsApp y coordinamos el día y el horario. La consulta puede ser a distancia o presencial en una veterinaria de Caballito.</p>
           <div class="hero__cta">
-            <a class="btn btn--wa" data-whatsapp href="#turno"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3.500 20.500l1.300-4.500a8.700 8.700 0 1 1 3.300 3.200z"/><path fill="currentColor" d="M8.900 7.200c.3-.3.900-.3 1.100.1l.8 1.700c.1.300.1.500-.1.800l-.6.700c.6 1.300 1.600 2.300 3 2.900l.8-.8c.2-.2.500-.3.800-.1l1.600.8c.4.2.5.700.2 1.100-.5.900-1.500 1.300-2.500 1.100-3-.7-5.300-3-6-5.800-.2-1 .1-1.900.9-2.500z"/></svg>Escribime por WhatsApp</a>
+            <a class="btn btn--wa" data-whatsapp data-mensaje="Hola Guadalupe, quiero pedir un turno." href="#turno"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3.500 20.500l1.300-4.500a8.700 8.700 0 1 1 3.300 3.200z"/><path fill="currentColor" d="M8.900 7.200c.3-.3.900-.3 1.100.1l.8 1.700c.1.300.1.500-.1.800l-.6.700c.6 1.300 1.600 2.300 3 2.900l.8-.8c.2-.2.500-.3.800-.1l1.600.8c.4.2.5.700.2 1.100-.5.900-1.500 1.300-2.500 1.100-3-.7-5.300-3-6-5.800-.2-1 .1-1.900.9-2.500z"/></svg>Pedir turno por WhatsApp</a>
             <a class="btn" href="https://www.instagram.com/guadamurganutrivet/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.200" cy="6.800" r=".6" fill="currentColor"/></svg>Instagram</a>
           </div>
-          <p class="aviso" id="aviso-whatsapp" role="status"></p>
         </div>
         <div class="checklist">
           <h3>Para la consulta, tené a mano</h3>
@@ -200,7 +196,7 @@
     </div>
   </footer>
   <a class="wa" data-whatsapp href="#turno" aria-label="Escribir por WhatsApp"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3.500 20.500l1.300-4.500a8.700 8.700 0 1 1 3.300 3.200z"/><path fill="currentColor" d="M8.900 7.200c.3-.3.900-.3 1.100.1l.8 1.700c.1.300.1.500-.1.800l-.6.700c.6 1.300 1.600 2.300 3 2.900l.8-.8c.2-.2.500-.3.800-.1l1.600.8c.4.2.5.700.2 1.100-.5.900-1.500 1.300-2.500 1.100-3-.7-5.300-3-6-5.800-.2-1 .1-1.900.9-2.500z"/></svg></a>
-  <a class="btn btn--main bar" data-turno href="#turno">Pedir turno</a>
+  <a class="btn btn--main bar" data-whatsapp data-mensaje="Hola Guadalupe, quiero pedir un turno." href="#turno">Pedir turno</a>
   <script src="script.js"></script>
 </body>
 </html>
