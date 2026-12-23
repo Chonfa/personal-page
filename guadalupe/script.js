@@ -1,7 +1,7 @@
 // Datos de contacto. Con cargarlos acá alcanza: los botones se actualizan solos.
 const CONTACTO = {
   // WhatsApp: código de país + 9 + área + número, solo dígitos. Formato: 549 11 XXXXXXXX
-  whatsapp: "",
+  whatsapp: "5491124068932",
   mensaje: "Hola Guadalupe, quiero hacerte una consulta sobre nutrición.",
   // Link de la agenda online (Calendly, Google Calendar, etc.)
   agenda: "",

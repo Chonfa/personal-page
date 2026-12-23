@@ -53,7 +53,7 @@ a { color: inherit; }
 .lead { font-size: clamp(19px, 2.2vw, 23px); line-height: 1.45; }
 .duo { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(32px, 6vw, 80px); align-items: center; }
 .duo--turno { grid-template-columns: 7fr 5fr; }
-.photo { display: block; width: 100%; height: auto; }
+.photo { display: block; width: 100%; height: auto; border-radius: 28px; }
 .soon { background: #fff; padding: 14px 18px; border-radius: 14px; font-weight: 600; }
 
 .cols h3 { color: #f6cfde; }
