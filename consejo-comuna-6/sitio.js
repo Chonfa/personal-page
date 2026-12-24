@@ -32,14 +32,14 @@ const fechaLarga = (iso, conDia = false) =>
     ...(conDia ? { weekday: "long" } : { year: "numeric" }),
   }).replace(",", "");
 const hoy = () => new Date().toLocaleDateString("en-CA", zona);
-// Último miércoles del mes; si ya pasó, el del mes siguiente.
-const ultimoMiercoles = (desde = hoy()) => {
+// Próximo último miércoles de mes, sin contar las fechas suspendidas.
+const ultimoMiercoles = (suspendidas = [], desde = hoy()) => {
   const [anio, mes] = desde.split("-").map(Number);
-  for (const m of [mes, mes + 1]) {
+  for (let m = mes; m < mes + 12; m++) {
     const d = new Date(Date.UTC(anio, m, 0));
     d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 4) % 7));
     const iso = d.toISOString().slice(0, 10);
-    if (iso >= desde) return iso;
+    if (iso >= desde && !suspendidas.includes(iso)) return iso;
   }
 };
 const porFecha = (a, b) => b.fecha.localeCompare(a.fecha);
@@ -62,12 +62,13 @@ const calendario = (a) => {
 };
 
 const secciones = {
-  proxima(caja, asambleas) {
+  async proxima(caja, asambleas) {
     const a = asambleas.filter((x) => x.fecha >= hoy()).sort(porFecha).at(-1);
     if (!a) {
+      const { sin_asamblea } = await leer("sitio");
       caja.replaceChildren(
         el("p", { class: "fecha" }, "Último miércoles de cada mes, 18\u00a0h"),
-        el("p", {}, `Por calendario, la próxima sería el ${fechaLarga(ultimoMiercoles(), true)}. Puede cambiar por feriados o receso: confirmá fecha y lugar en el `,
+        el("p", {}, `Por calendario, la próxima sería el ${fechaLarga(ultimoMiercoles(sin_asamblea), true)}. Puede cambiar: confirmá fecha y lugar en el `,
           enlace("https://www.instagram.com/consejo_consultivo_comuna_6/", "Instagram del Consejo"), "."));
       return;
     }

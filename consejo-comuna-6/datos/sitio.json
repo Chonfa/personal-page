@@ -1,5 +1,6 @@
 {
   "borrador": true,
   "correo": "consejoconsultivo6.info@gmail.com",
-  "correo_confirmado": false
+  "correo_confirmado": false,
+  "sin_asamblea": ["2026-12-30"]
 }
