@@ -28,7 +28,7 @@ a:hover{text-decoration-thickness:.14em}
 .cabecera{border-bottom:1px solid var(--linea)}
 .cabecera .ancho{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem 2rem;padding-block:1rem}
 .marca{display:flex;align-items:center;gap:.75rem;color:var(--tinta);text-decoration:none;line-height:1.15}
-.marca svg{width:2.75rem;height:auto;flex:none}
+.marca img{width:4.5rem;height:auto;flex:none}
 .marca strong{display:block;font-size:1.125rem;font-stretch:92%}
 .marca strong{color:var(--tinta)}
 .marca span{color:var(--gris);font-size:.9375rem}
