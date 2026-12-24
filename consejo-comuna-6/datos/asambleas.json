@@ -1,0 +1,32 @@
+[
+  {
+    "numero": 130,
+    "fecha": "2026-11-26",
+    "hora": "18:30",
+    "lugar": "",
+    "nota": "Reprogramada: estaba prevista para el día anterior.",
+    "acta": "",
+    "fuente": "https://www.instagram.com/p/DgKih_PRBmm/",
+    "fuente_nombre": "Instagram del Consejo"
+  },
+  {
+    "numero": 127,
+    "fecha": "2026-08-26",
+    "hora": "18:45",
+    "lugar": "Sede Comunal 6, Av. Patricias Argentinas 277",
+    "nota": "El sitio de la Ciudad publica el archivo como «Acta 126»; el documento dice 127.",
+    "acta": "https://buenosaires.gob.ar/sites/default/files/2026-10/SCAN_Acta_126_CCC6_agosto_2026%20%282%29.pdf",
+    "fuente": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/gestion-comunal/comunas/comuna-6/transparencia-activa/actas-del-consejo-consultivo",
+    "fuente_nombre": "Transparencia activa, Comuna 6"
+  },
+  {
+    "numero": 122,
+    "fecha": "2026-02-25",
+    "hora": "",
+    "lugar": "Sede Comunal 6, Av. Patricias Argentinas 277",
+    "nota": "Primera asamblea de 2026.",
+    "acta": "",
+    "fuente": "https://caballitourbano.com.ar/participar-hace-la-diferencia/",
+    "fuente_nombre": "Caballito Urbano, 3/3/2026"
+  }
+]

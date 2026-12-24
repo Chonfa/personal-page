@@ -1,0 +1,23 @@
+[
+  {
+    "tipo": "Actas",
+    "titulo": "Acta de la Asamblea N.º 127",
+    "fecha": "2026-08-26",
+    "url": "https://buenosaires.gob.ar/sites/default/files/2026-10/SCAN_Acta_126_CCC6_agosto_2026%20%282%29.pdf",
+    "nota": "PDF escaneado, 2 páginas, en el sitio de la Ciudad."
+  },
+  {
+    "tipo": "Normativa",
+    "titulo": "Ley 1777, Orgánica de Comunas",
+    "fecha": "",
+    "url": "https://ligadelconsorcista.org/legislacion/ley-org-nica-comunas-ley-1777",
+    "nota": "Los artículos 33 a 37 tratan sobre el Consejo Consultivo. Copia en un sitio no oficial."
+  },
+  {
+    "tipo": "Normativa",
+    "titulo": "Constitución de la Ciudad de Buenos Aires",
+    "fecha": "",
+    "url": "https://buenosaires.gob.ar/laciudad/la-constitucion",
+    "nota": "El artículo 131 prevé un organismo consultivo en cada comuna."
+  }
+]
