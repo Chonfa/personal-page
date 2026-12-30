@@ -50,7 +50,7 @@
     <section class="wrap section" id="about">
       <h2>About</h2>
       <div class="prose">
-        <p>I started as a developer at IBM in 2015 and have since worked on platform services at Medallia, a movie recommendation platform at Mantika, and market analysis services at Palmarium.</p>
+        <p>I started as a developer at IBM in 2015 and have since worked on platform services at Medallia, a movie recommendation platform at Mantika, and an investment platform at Palmarium.</p>
         <p>Much of that work has been taking over systems already in production and making them easier to operate: better alerts, useful dashboards, cleaner code and fewer surprises. I have also been a teaching assistant at the University of Buenos Aires since 2018.</p>
         <p>I'm looking for software work with social impact, especially in civic tech, climate, mobility or geospatial data.</p>
       </div>
@@ -62,12 +62,25 @@
         <li class="stop">
           <p class="stop__when">Mar 2024 – Nov 2026</p>
           <div>
-            <h3>Data Engineer <span>Palmarium</span></h3>
+            <h3>Senior Software Engineer <span>Palmarium</span></h3>
+            <p>Fintech startup building a platform that creates and rebalances investment portfolios.</p>
             <ul>
-              <li>Developed, maintained and monitored market analysis services.</li>
-              <li>Improved observability and alerting across an existing codebase.</li>
+              <li>Built and maintained the Python libraries behind the platform: quantitative signals, risk modelling, portfolio analytics and client reports.</li>
+              <li>Developed a client for a broker's trading API and daily market data pipelines.</li>
+              <li>Contributed to the portfolio optimization service, which runs on AWS.</li>
+              <li>Improved observability and alerting across processes and infrastructure.</li>
+              <li>Integrated LLMs through AWS Bedrock to explain investment decisions to clients.</li>
             </ul>
-            <p class="tech">Python, Linux</p>
+            <p class="tech">Python, pandas, FastAPI, PostgreSQL, AWS (S3, SQS, Bedrock), Docker, New Relic</p>
+          </div>
+        </li>
+        <li class="stop stop--now">
+          <p class="stop__when">2018 – Present</p>
+          <div>
+            <h3>Teaching Assistant <span>University of Buenos Aires</span></h3>
+            <ul>
+              <li>Algorithms and Data Structures II, Computer Architecture I, and Software Engineering I.</li>
+            </ul>
           </div>
         </li>
         <li class="stop">
@@ -106,22 +119,10 @@
             <p class="tech">Java, Kubernetes, Docker, Kafka, Elasticsearch</p>
           </div>
         </li>
-        <li class="stop stop--now">
-          <p class="stop__when">2018 – Present</p>
-          <div>
-            <h3>Teaching Assistant <span>University of Buenos Aires</span></h3>
-            <ul>
-              <li>Algorithms and Data Structures II, Computer Architecture I, and Software Engineering I.</li>
-            </ul>
-          </div>
-        </li>
         <li class="stop">
           <p class="stop__when">Sep 2015 – Apr 2017</p>
           <div>
             <h3>Software Developer <span>IBM Argentina</span></h3>
-            <ul>
-              <li>Designed and developed a tool to log working hours and assess the cost and duration of projects.</li>
-            </ul>
           </div>
         </li>
       </ol>
@@ -130,11 +131,10 @@
     <section class="wrap section" id="skills">
       <h2>Skills</h2>
       <dl class="skills">
-        <div><dt>Languages</dt><dd>Python, Java, TypeScript, SQL</dd></div>
-        <div><dt>Data</dt><dd>PostgreSQL, BigQuery, Elasticsearch, Kafka, DuckDB, pandas</dd></div>
-        <div><dt>Platform</dt><dd>Linux, Docker, Kubernetes, New Relic, GitHub Actions</dd></div>
+        <div><dt>Languages</dt><dd>Python, Java, SQL</dd></div>
+        <div><dt>Data</dt><dd>PostgreSQL, BigQuery, Elasticsearch, Kafka, pandas</dd></div>
+        <div><dt>Platform</dt><dd>FastAPI, AWS, Linux, Docker, Kubernetes, New Relic, GitHub Actions</dd></div>
         <div><dt>Geospatial</dt><dd>GeoPandas, Shapely, OpenStreetMap, GTFS</dd></div>
-        <div><dt>Web</dt><dd>React, Vite, Tailwind CSS, Supabase</dd></div>
       </dl>
     </section>
 
@@ -152,17 +152,6 @@
           <p>Finds the streets where the most bus lines overlap and no dedicated lane exists, combining current OpenStreetMap routes with GTFS frequencies.</p>
           <p class="tech">Python, GeoPandas, OpenStreetMap, GTFS</p>
           <p class="card__links"><a href="https://claude.ai/artifact/WVPzD8RFyR4QCsWJ6WGrtK" target="_blank" rel="noopener">Explore the map</a></p>
-        </article>
-        <article class="card">
-          <h3>Bike lane counter</h3>
-          <p>Counts bikes, pedestrians and vehicles with a phone camera. Images are analysed on the phone and discarded at once; only the totals are saved.</p>
-          <p class="tech">JavaScript, TensorFlow.js, Apps Script</p>
-          <p class="card__links"><a href="https://chonfa.github.io/contador-ciclovias/" target="_blank" rel="noopener">Open the counter</a> <a href="https://github.com/Chonfa/contador-ciclovias" target="_blank" rel="noopener">View the code</a></p>
-        </article>
-        <article class="card">
-          <h3>Traffic lights in Caballito</h3>
-          <p>Classifies signalled crossings as ones to keep, remove or switch to flashing at night, using traffic counts, crash records and nearby schools and hospitals.</p>
-          <p class="tech">Python, GeoPandas, OpenStreetMap</p>
         </article>
         <article class="card">
           <h3>SUBE transport data</h3>

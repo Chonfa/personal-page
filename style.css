@@ -63,6 +63,7 @@ h1, h2, h3 { color: var(--strong); line-height: 1.2; text-wrap: balance; }
 .stop__when { font: 400 .875rem/1.7 var(--mono); color: var(--muted); }
 .stop h3, .edu h3 { font-size: 1.25rem; }
 .stop h3 span { display: block; color: var(--sign); font-size: 1.0625rem; font-weight: 600; margin-top: .2rem; }
+.stop h3 + p { margin-top: .5rem; }
 .stop ul { margin-block: .75rem; padding-left: 1.1rem; list-style: disc; display: grid; gap: .35rem; max-width: 40rem; }
 .stop ul ::marker { color: var(--muted); }
 
